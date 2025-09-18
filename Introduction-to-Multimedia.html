@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to Multimedia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fafb;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #4f46e5, #3b82f6);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #1e3a8a;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card i {
+      font-size: 40px;
+      color: #3b82f6;
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+  <script>
+    function showExample(type) {
+      let examples = {
+        text: "Example: E-books, news articles, digital documents",
+        image: "Example: Photos, infographics, digital art",
+        audio: "Example: Podcasts, audiobooks, background music",
+        video: "Example: Movies, YouTube clips, tutorials",
+        animation: "Example: Cartoons, animated ads, GIFs",
+        interactive: "Example: Websites, games, VR simulations"
+      };
+      alert(examples[type]);
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>Introduction to Multimedia</h1>
+    <p>Understanding Multimedia, Its Elements, and Types</p>
+  </header>
+
+  <section>
+    <h2>What is Multimedia?</h2>
+    <p>Multimedia is the combination of different forms of content such as text, audio, images, animations, video, and interactive elements to present information in an engaging way.</p>
+
+    <h2>Elements of Multimedia</h2>
+    <div class="grid">
+      <div class="card" onclick="showExample('text')">
+        <i class="fas fa-file-alt"></i>
+        <h3>Text</h3>
+      </div>
+      <div class="card" onclick="showExample('image')">
+        <i class="fas fa-image"></i>
+        <h3>Images</h3>
+      </div>
+      <div class="card" onclick="showExample('audio')">
+        <i class="fas fa-music"></i>
+        <h3>Audio</h3>
+      </div>
+      <div class="card" onclick="showExample('video')">
+        <i class="fas fa-video"></i>
+        <h3>Video</h3>
+      </div>
+      <div class="card" onclick="showExample('animation')">
+        <i class="fas fa-film"></i>
+        <h3>Animation</h3>
+      </div>
+      <div class="card" onclick="showExample('interactive')">
+        <i class="fas fa-gamepad"></i>
+        <h3>Interactive Content</h3>
+      </div>
+    </div>
+
+    <h2>Types of Multimedia</h2>
+    <ul>
+      <li><strong>Linear Multimedia:</strong> Moves in a straight sequence, e.g., movies.</li>
+      <li><strong>Nonlinear Multimedia:</strong> User-controlled navigation, e.g., websites, games.</li>
+      <li><strong>Interactive Multimedia:</strong> Combines user input and multimedia elements.</li>
+      <li><strong>Hypermedia:</strong> Multimedia linked via hyperlinks, e.g., the web.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Multimedia Learning | Designed for Students</p>
+  </footer>
+</body>
+</html>
